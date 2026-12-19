@@ -1,4 +1,6 @@
-﻿# 🍌 THE LAST BANANA
+﻿![The Last Banana](assets/the-last-banana-icon.webp)
+
+# 🍌 THE LAST BANANA
 
 ### The Lonely Banana Warrior: In Search of His Lost Love and Battling the 12 Demons
 
@@ -86,3 +88,4 @@ Thank you for supporting independent game development!
 *One warrior. Twelve demons. One unforgettable journey.*
 
 © 2026 Sinus Studios. All rights reserved.
+
