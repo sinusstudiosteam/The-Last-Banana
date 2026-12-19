@@ -1,4 +1,4 @@
-﻿![The Last Banana Official Banner](assets/banner.jpg)
+﻿![The Last Banana Official Banner](assets/Golden%20Orb%20Banana%20Knight.png)
 
 # 🍌 THE LAST BANANA
 
@@ -110,3 +110,4 @@ Include your Windows version, error message, and steps to reproduce the problem.
 *One Warrior. Twelve Demons. One Mission.*
 
 © 2026 Sinus Studios. All rights reserved.
+
