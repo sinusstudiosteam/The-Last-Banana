@@ -1,4 +1,4 @@
-﻿![The Last Banana](assets/the-last-banana-icon.webp)
+﻿![The Last Banana Official Banner](assets/banner.jpg)
 
 # 🍌 THE LAST BANANA
 
@@ -6,7 +6,7 @@
 
 **An offline single-player adventure by Sinus Studios.**
 
-The Last Banana is an independent game developed and published by Sinus Studios.
+![Game Logo](assets/the-last-banana-icon.webp)
 
 ## 🎮 Download the Game
 
@@ -14,7 +14,7 @@ The Last Banana is an independent game developed and published by Sinus Studios.
 
 [⬇️ DOWNLOAD THE LAST BANANA](https://github.com/sinusstudiosteam/The-Last-Banana/releases/download/v1.0.2/TheLastBanana.exe)
 
-[View all releases](https://github.com/sinusstudiosteam/The-Last-Banana/releases)
+[View All Releases](https://github.com/sinusstudiosteam/The-Last-Banana/releases)
 
 ## 📖 About the Game
 
@@ -26,29 +26,29 @@ A small banana. A big adventure. Twelve demons. One mission.
 
 ## 🕹️ Game Features
 
-- **Single-player:** Designed for one player.
-- **Offline:** No internet connection is required to play.
-- **Adventure:** A journey featuring twelve demons.
-- **Windows:** Designed for Windows 10 and Windows 11 (64-bit).
+- Single-player adventure.
+- Fully playable offline.
+- No internet connection required for gameplay.
+- Windows 10 and Windows 11 (64-bit).
 
 ## 🏢 About Sinus Studios
 
-The Last Banana is the **first game released by Sinus Studios**.
+The Last Banana is the first game released by Sinus Studios.
 
 It marks the beginning of the studio's journey into independent game development.
 
 **Publisher:** Sinus Studios  
 **Developer:** Seed Nariman Sarmalek
 
-## 🤖 Development and the Role of AI
+## 🤖 Development and AI
 
 AI-assisted tools were used during parts of the development process.
 
-AI was used as a supporting tool to assist development, not as the primary creator of the game.
+AI was used as a supporting development tool, not as the primary creator of the game.
 
-The creative direction, core development, design decisions, and overall vision belong to the human developer.
+The creative direction, development decisions, design, and overall vision belong to the human developer.
 
-At Sinus Studios, we see AI as a tool that can support creativity and productivity, while human creativity and decision-making remain central to the development process.
+At Sinus Studios, AI is considered a tool that supports creativity and productivity, while human creativity remains at the heart of development.
 
 ## 🖥️ System Requirements
 
@@ -60,55 +60,53 @@ At Sinus Studios, we see AI as a tool that can support creativity and productivi
 
 ## 🚀 Installation
 
-1. Download `TheLastBanana.exe` from the official release.
+1. Download TheLastBanana.exe.
 2. Run the executable.
-3. The game launcher starts the local game service and opens the game in your browser.
-4. Enjoy the game offline.
+3. The launcher starts the local game service.
+4. The game opens in your browser.
+5. Enjoy the adventure offline.
 
-## 🔐 Security and Privacy Information
+## 💾 Save Data
 
-### Executable security
-
-The current Windows executable is **not digitally signed with a trusted code-signing certificate**.
-
-Windows SmartScreen may therefore display a warning when you run it. Publisher information embedded in the executable is metadata and does not prove that the file has a valid digital signature.
-
-### How the game runs
-
-The executable launches a local game service and opens the game in Microsoft Edge or Google Chrome.
-
-The game is designed to work offline and does not require an online account or internet connection to play.
-
-### Save data
-
-The browser profile and local game data are stored at:
+Local browser profile and game data:
 
 `%LOCALAPPDATA%\TheLastBanana\BrowserProfile`
 
-### Safety recommendations
+## 🔐 Security and Privacy
 
-- Download the executable only from this official GitHub repository.
-- Check the SHA-256 hash when one is published for the release.
-- Scan the downloaded file with Microsoft Defender or another trusted security product.
-- Do not run modified copies obtained from unofficial websites.
-- If Windows displays a security warning, understand that the executable is currently unsigned; do not bypass warnings for files from untrusted sources.
+### Digital Signature
 
-No claim of a formal security audit or malware-free certification is being made.
+The current executable is not digitally signed with a trusted code-signing certificate.
+
+Windows SmartScreen may display a warning. Publisher metadata embedded in the executable is not a digital signature.
+
+### How the Game Works
+
+The launcher starts a local game service and opens the game in Microsoft Edge or Google Chrome.
+
+The game is designed to operate offline. No online account or internet connection is required for gameplay.
+
+### Security Recommendations
+
+- Download only from this official GitHub repository.
+- Scan the executable using Microsoft Defender or another trusted security product.
+- Verify the published SHA-256 checksum when available.
+- Do not run modified executables from unofficial sources.
+
+No independent security audit or malware-free certification is being claimed.
 
 ## 🐛 Bug Reports and Support
 
-Found a bug or having trouble running the game?
+Found a bug?
 
-[Open an issue](https://github.com/sinusstudiosteam/The-Last-Banana/issues)
+[Open an Issue](https://github.com/sinusstudiosteam/The-Last-Banana/issues)
 
-Please include:
-- Your Windows version
-- The error message
-- Steps to reproduce the issue
+Include your Windows version, error message, and steps to reproduce the problem.
 
 ---
 
-**THE LAST BANANA**  
+**THE LAST BANANA**
+
 *One Warrior. Twelve Demons. One Mission.*
 
 © 2026 Sinus Studios. All rights reserved.
