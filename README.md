@@ -2,38 +2,53 @@
 
 # 🍌 THE LAST BANANA
 
-### The Lonely Banana Warrior: In Search of His Lost Love and Battling the 12 Demons
+### One Warrior. Twelve Demons. One Mission.
 
-**One warrior. Twelve demons. One unforgettable journey.**
+**An offline single-player adventure by Sinus Studios.**
 
-Welcome to **The Last Banana**, an independent game published by **Sinus Studios**.
+The Last Banana is an independent game developed and published by Sinus Studios.
 
 ## 🎮 Download the Game
 
-### Version 1.0.2 — Windows 64-bit
+### Version 1.0.2 | Windows 64-bit
 
-[⬇️ DOWNLOAD THE GAME](https://github.com/sinusstudiosteam/The-Last-Banana/releases/download/v1.0.2/TheLastBanana_Release_v1.0.2.zip)
+[⬇️ DOWNLOAD THE LAST BANANA](https://github.com/sinusstudiosteam/The-Last-Banana/releases/download/v1.0.2/TheLastBanana.exe)
 
-[View All Releases](https://github.com/sinusstudiosteam/The-Last-Banana/releases)
+[View all releases](https://github.com/sinusstudiosteam/The-Last-Banana/releases)
 
 ## 📖 About the Game
 
 The Last Banana follows a lonely banana warrior searching for his lost love.
 
-His journey leads him into a mysterious world where twelve demons stand between him and his mission.
+His journey takes him into a mysterious world where twelve demons stand between him and his mission.
 
-Prepare for an adventure filled with challenges, mystery, and unexpected moments.
+A small banana. A big adventure. Twelve demons. One mission.
 
-**A small banana. A big adventure. Twelve demons. One mission.**
+## 🕹️ Game Features
 
-## ✨ Game Information
+- **Single-player:** Designed for one player.
+- **Offline:** No internet connection is required to play.
+- **Adventure:** A journey featuring twelve demons.
+- **Windows:** Designed for Windows 10 and Windows 11 (64-bit).
 
-- **Title:** The Last Banana
-- **Publisher:** Sinus Studios
-- **Developer:** Seed Nariman Sarmalek
-- **Version:** 1.0.2
-- **Platform:** Windows 10 / Windows 11
-- **Architecture:** 64-bit
+## 🏢 About Sinus Studios
+
+The Last Banana is the **first game released by Sinus Studios**.
+
+It marks the beginning of the studio's journey into independent game development.
+
+**Publisher:** Sinus Studios  
+**Developer:** Seed Nariman Sarmalek
+
+## 🤖 Development and the Role of AI
+
+AI-assisted tools were used during parts of the development process.
+
+AI was used as a supporting tool to assist development, not as the primary creator of the game.
+
+The creative direction, core development, design decisions, and overall vision belong to the human developer.
+
+At Sinus Studios, we see AI as a tool that can support creativity and productivity, while human creativity and decision-making remain central to the development process.
 
 ## 🖥️ System Requirements
 
@@ -41,51 +56,59 @@ Prepare for an adventure filled with challenges, mystery, and unexpected moments
 - Microsoft Edge or Google Chrome
 - No Python installation required
 - No administrator rights required
-- No internet connection required
+- No internet connection required for gameplay
 
-## 🚀 Installation Guide
+## 🚀 Installation
 
-1. Download the release ZIP.
-2. Extract the ZIP archive.
-3. Open the extracted folder.
-4. Run `TheLastBanana.exe`.
-5. Enjoy the adventure!
+1. Download `TheLastBanana.exe` from the official release.
+2. Run the executable.
+3. The game launcher starts the local game service and opens the game in your browser.
+4. Enjoy the game offline.
 
-## 💾 Save Data
+## 🔐 Security and Privacy Information
 
-Game settings and save data are stored locally at:
+### Executable security
+
+The current Windows executable is **not digitally signed with a trusted code-signing certificate**.
+
+Windows SmartScreen may therefore display a warning when you run it. Publisher information embedded in the executable is metadata and does not prove that the file has a valid digital signature.
+
+### How the game runs
+
+The executable launches a local game service and opens the game in Microsoft Edge or Google Chrome.
+
+The game is designed to work offline and does not require an online account or internet connection to play.
+
+### Save data
+
+The browser profile and local game data are stored at:
 
 `%LOCALAPPDATA%\TheLastBanana\BrowserProfile`
 
-## 🔐 Security Information
+### Safety recommendations
 
-The current executable is not digitally signed with a trusted publisher certificate. Windows SmartScreen may display a security warning.
+- Download the executable only from this official GitHub repository.
+- Check the SHA-256 hash when one is published for the release.
+- Scan the downloaded file with Microsoft Defender or another trusted security product.
+- Do not run modified copies obtained from unofficial websites.
+- If Windows displays a security warning, understand that the executable is currently unsigned; do not bypass warnings for files from untrusted sources.
 
-Publisher metadata is embedded in the executable but does not constitute a digital signature.
+No claim of a formal security audit or malware-free certification is being made.
 
-Download the game only from this official repository.
-
-## 🐛 Bug Reports & Support
+## 🐛 Bug Reports and Support
 
 Found a bug or having trouble running the game?
 
-[Open an Issue](https://github.com/sinusstudiosteam/The-Last-Banana/issues)
+[Open an issue](https://github.com/sinusstudiosteam/The-Last-Banana/issues)
 
-Please include your Windows version, the error message, and steps to reproduce the problem.
-
-## 🏢 About Sinus Studios
-
-Sinus Studios is the publisher of The Last Banana.
-
-We believe creative ideas deserve to become real experiences.
-
-Thank you for supporting independent game development!
+Please include:
+- Your Windows version
+- The error message
+- Steps to reproduce the issue
 
 ---
 
-**🍌 THE LAST BANANA**
-
-*One warrior. Twelve demons. One unforgettable journey.*
+**THE LAST BANANA**  
+*One Warrior. Twelve Demons. One Mission.*
 
 © 2026 Sinus Studios. All rights reserved.
-
