@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://sinusstudiosteam.github.io/The-Last-Banana/sitemap.xml
